@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cafe Menu</title>
+    <title>Camper Café · Menú</title>
     <link href="style.css" rel="stylesheet"/>
+    <script src="pedido.js" defer></script>
   </head>
   <body>
     <div class="menu">
@@ -13,8 +14,8 @@
         <p class="established">Est. 2020</p>
         <hr>
         <section>
-          <h2>Coffee</h2>
-          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/coffee.jpg" alt="coffee icon"/>
+          <h2>Cafés</h2>
+          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/coffee.jpg" alt=""/>
           <article class="item">
             <p class="flavor">French Vanilla</p><p class="price">3.00</p>
           </article>
@@ -32,8 +33,8 @@
           </article>
         </section>
         <section>
-          <h2>Desserts</h2>
-          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg" alt="pie icon"/>
+          <h2>Postres</h2>
+          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg" alt=""/>
           <article class="item">
             <p class="dessert">Donut</p><p class="price">1.50</p>
           </article>
@@ -48,10 +49,11 @@
           </article>
         </section>
       </main>
+      <section class="pedido" aria-live="polite"><h2>Tu pedido</h2><ul id="pedido"></ul><p><strong>Total: US$ <span id="total">0.00</span></strong></p><button type="button" id="vaciar">Vaciar</button> <button type="button" id="imprimir">Imprimir</button></section>
       <hr class="bottom-line">
       <footer>
         <p>
-          <a href="https://www.freecodecamp.org" target="_blank">Visit our website - CP</a>
+          <a href="https://www.freecodecamp.org" target="_blank" rel="noopener noreferrer">Inspirado en un reto de freeCodeCamp</a>
         </p>
         <p class="address">Cristian Palacio</p>
       </footer>
